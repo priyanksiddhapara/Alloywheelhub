@@ -1,0 +1,124 @@
+[{
+  "_id": {
+    "$oid": "69d64eeed7cee37f3347002b"
+  },
+  "name": "Admin User",
+  "email": "admin@alloywheels.com",
+  "password": "$2a$10$uMrBPenpZoNqXZ4jpNvK3.KVykWVmT/5sdUjtD/70KL8N5yGAZ7oe",
+  "role": "admin",
+  "createdAt": {
+    "$date": "2026-04-08T12:49:50.572Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69d64eeed7cee37f3347002d"
+  },
+  "name": "Rahul",
+  "email": "rahul@example.com",
+  "password": "$2a$10$4TVCdoVMkkPL70w7KuSb4.hUHkzqUHYZJ4op8RmrCS6fFJascVZtW",
+  "role": "user",
+  "createdAt": {
+    "$date": "2026-04-08T12:49:50.722Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69d669ae263aef2e4b81c1d0"
+  },
+  "name": "nitish pandey",
+  "email": "n@gmail.com",
+  "password": "$2a$10$h6b3qH3qCg8ARyFQCFsoBecddmDmIaMybjbnROV7hhSgUrVFIn62m",
+  "role": "user",
+  "phone": "1111111111",
+  "createdAt": {
+    "$date": "2026-04-08T14:43:58.387Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69d673ed5025bedbdb4e5710"
+  },
+  "name": "yagnik tank",
+  "email": "y@gmail.com",
+  "password": "$2a$10$i9lFWArbEVRnve/XbomW3u7pe4tPaVwptz983M8h.m2hzHtsypf0e",
+  "role": "user",
+  "phone": "",
+  "createdAt": {
+    "$date": "2026-04-08T15:27:41.421Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69d677e88904b52f7671cf5e"
+  },
+  "name": "Devang korat",
+  "email": "dev@gmail.com",
+  "password": "$2a$10$1sFq0na8e7AaYjaL9Wsfm.PI2bgPeLR9zMMSd.JqkCqtYrO43ouam",
+  "role": "user",
+  "phone": "",
+  "emailVerified": false,
+  "lastLogin": {
+    "$date": "2026-04-08T15:44:40.377Z"
+  },
+  "createdAt": {
+    "$date": "2026-04-08T15:44:40.386Z"
+  },
+  "__v": 0,
+  "refreshToken": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5ZDY3N2U4ODkwNGI1MmY3NjcxY2Y1ZSIsInR5cGUiOiJyZWZyZXNoIiwiaWF0IjoxNzc1NjYzMDgwLCJleHAiOjE3NzgyNTUwODB9.PPQovnQl_T1tneZ1We8urdkabadoEOIjHN4c9QKMHrE"
+},
+{
+  "_id": {
+    "$oid": "69d67dfda23ec7767e4c45f0"
+  },
+  "name": "nitish pandey",
+  "email": "nitish@gmail.com",
+  "password": "$2a$10$6TVmLAVH8GfNKOXD/Ff.quVb1qyFgvxQrRNTAiBPcsYFud2P4GKE.",
+  "phone": "",
+  "role": "user",
+  "createdAt": {
+    "$date": "2026-04-08T16:10:37.794Z"
+  },
+  "updatedAt": {
+    "$date": "2026-04-08T16:10:37.794Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69dc7f18c4946d03738113a2"
+  },
+  "name": "Prince Rathod",
+  "email": "prince@gmail.com",
+  "password": "$2a$10$hYSq/89DUHZq8USnhUmZTu6mIvEqb.kRR8u4947DTCT.Hfw2mikyW",
+  "phone": "5566998877",
+  "role": "user",
+  "createdAt": {
+    "$date": "2026-04-13T05:28:56.426Z"
+  },
+  "updatedAt": {
+    "$date": "2026-04-13T05:28:56.426Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69dcf4541ecc372b22e6f000"
+  },
+  "name": "priyank9",
+  "email": "priyank9@gmail.com",
+  "password": "$2a$10$VUkKjAWNNlEkNK/84.t6SOtFYqhjWBP3ivVjhVeh1clpbyeHbA14e",
+  "phone": "",
+  "role": "user",
+  "createdAt": {
+    "$date": "2026-04-13T13:49:08.129Z"
+  },
+  "updatedAt": {
+    "$date": "2026-04-13T13:49:08.129Z"
+  },
+  "__v": 0
+}]

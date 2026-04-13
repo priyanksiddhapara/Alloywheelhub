@@ -1,0 +1,406 @@
+[{
+  "_id": {
+    "$oid": "69db464bbcb3808e605888af"
+  },
+  "name": "Orays 12 Inch Multi-Spoke Matte Black",
+  "brand": "Orays",
+  "size": "12\"",
+  "price": 18999,
+  "originalPrice": 30000,
+  "stock": 25,
+  "featured": true,
+  "ratings": 4.5,
+  "numReviews": 128,
+  "description": "Multi-spoke design with matte black finish. Perfect for compact cars.",
+  "specifications": {
+    "finish": "Matte Black",
+    "material": "Aluminum Alloy",
+    "color": "Black"
+  },
+  "isAvailable": true,
+  "images": [],
+  "__v": 0,
+  "createdAt": {
+    "$date": "2026-04-12T07:14:19.987Z"
+  },
+  "updatedAt": {
+    "$date": "2026-04-12T07:14:19.987Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69db464bbcb3808e605888b0"
+  },
+  "name": "Orays 12 Inch Dual Spoke Deep Silver",
+  "brand": "Orays",
+  "size": "12\"",
+  "price": 20500,
+  "originalPrice": 33000,
+  "stock": 30,
+  "featured": false,
+  "ratings": 4.3,
+  "numReviews": 95,
+  "description": "Dual spoke design with deep silver finish for a classic look.",
+  "specifications": {
+    "finish": "Deep Silver",
+    "material": "Aluminum Alloy",
+    "color": "Silver"
+  },
+  "isAvailable": true,
+  "images": [],
+  "__v": 0,
+  "createdAt": {
+    "$date": "2026-04-12T07:14:19.988Z"
+  },
+  "updatedAt": {
+    "$date": "2026-04-12T07:14:19.988Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69db464bbcb3808e605888b1"
+  },
+  "name": "Orays 12 Inch Diamond Cut",
+  "brand": "Orays",
+  "size": "12\"",
+  "price": 22000,
+  "originalPrice": 35000,
+  "stock": 15,
+  "featured": false,
+  "ratings": 4.6,
+  "numReviews": 67,
+  "description": "Premium diamond cut finish for enhanced visual appeal.",
+  "specifications": {
+    "finish": "Diamond Cut",
+    "material": "Aluminum Alloy",
+    "color": "Silver"
+  },
+  "isAvailable": true,
+  "images": [],
+  "__v": 0,
+  "createdAt": {
+    "$date": "2026-04-12T07:14:19.988Z"
+  },
+  "updatedAt": {
+    "$date": "2026-04-12T07:14:19.988Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69db464bbcb3808e605888b2"
+  },
+  "name": "Orays 14 Inch Diamond Cut",
+  "brand": "Orays",
+  "size": "14\"",
+  "price": 22500,
+  "originalPrice": 38000,
+  "stock": 20,
+  "featured": true,
+  "ratings": 4.7,
+  "numReviews": 156,
+  "description": "Premium diamond cut finish for 14 inch wheels. Excellent durability.",
+  "specifications": {
+    "finish": "Diamond Cut",
+    "material": "Aluminum Alloy",
+    "color": "Silver"
+  },
+  "isAvailable": true,
+  "images": [],
+  "__v": 0,
+  "createdAt": {
+    "$date": "2026-04-12T07:14:19.988Z"
+  },
+  "updatedAt": {
+    "$date": "2026-04-12T07:14:19.988Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69db464bbcb3808e605888b3"
+  },
+  "name": "Orays 14 Inch Black Edition",
+  "brand": "Orays",
+  "size": "14\"",
+  "price": 24500,
+  "originalPrice": 40000,
+  "stock": 18,
+  "featured": false,
+  "ratings": 4.4,
+  "numReviews": 112,
+  "description": "Black edition with sporty look. Perfect for enthusiasts.",
+  "specifications": {
+    "finish": "Matte Black",
+    "material": "Aluminum Alloy",
+    "color": "Black"
+  },
+  "isAvailable": true,
+  "images": [],
+  "__v": 0,
+  "createdAt": {
+    "$date": "2026-04-12T07:14:19.988Z"
+  },
+  "updatedAt": {
+    "$date": "2026-04-12T07:14:19.988Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69db464bbcb3808e605888b4"
+  },
+  "name": "Orays 14 Inch Dual Spoke Diamond Cut",
+  "brand": "Orays",
+  "size": "14\"",
+  "price": 23500,
+  "originalPrice": 39000,
+  "stock": 22,
+  "featured": false,
+  "ratings": 4.5,
+  "numReviews": 89,
+  "description": "Dual spoke design with diamond cut finish.",
+  "specifications": {
+    "finish": "Diamond Cut",
+    "material": "Aluminum Alloy",
+    "color": "Silver"
+  },
+  "isAvailable": true,
+  "images": [],
+  "__v": 0,
+  "createdAt": {
+    "$date": "2026-04-12T07:14:19.988Z"
+  },
+  "updatedAt": {
+    "$date": "2026-04-12T07:14:19.988Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69db464bbcb3808e605888b5"
+  },
+  "name": "Orays 14 Inch Copper Edition",
+  "brand": "Orays",
+  "size": "14\"",
+  "price": 25500,
+  "originalPrice": 42000,
+  "stock": 12,
+  "featured": true,
+  "ratings": 4.8,
+  "numReviews": 78,
+  "description": "Unique copper finish for a distinctive look.",
+  "specifications": {
+    "finish": "Copper",
+    "material": "Aluminum Alloy",
+    "color": "Copper"
+  },
+  "isAvailable": true,
+  "images": [],
+  "__v": 0,
+  "createdAt": {
+    "$date": "2026-04-12T07:14:19.988Z"
+  },
+  "updatedAt": {
+    "$date": "2026-04-12T07:14:19.988Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69db464bbcb3808e605888b6"
+  },
+  "name": "Orays 16 Inch Dual Spoke",
+  "brand": "Orays",
+  "size": "16\"",
+  "price": 28500,
+  "originalPrice": 48000,
+  "stock": 15,
+  "featured": true,
+  "ratings": 4.6,
+  "numReviews": 203,
+  "description": "Dual spoke design for sporty look. Great for sedans.",
+  "specifications": {
+    "finish": "Dual Spoke",
+    "material": "Aluminum Alloy",
+    "color": "Silver"
+  },
+  "isAvailable": true,
+  "images": [],
+  "__v": 0,
+  "createdAt": {
+    "$date": "2026-04-12T07:14:19.988Z"
+  },
+  "updatedAt": {
+    "$date": "2026-04-12T07:14:19.988Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69db464bbcb3808e605888b7"
+  },
+  "name": "Orays 16 Inch Copper Edition",
+  "brand": "Orays",
+  "size": "16\"",
+  "price": 29999,
+  "originalPrice": 49999,
+  "stock": 10,
+  "featured": true,
+  "ratings": 4.9,
+  "numReviews": 145,
+  "description": "Premium copper edition with exceptional finish.",
+  "specifications": {
+    "finish": "Copper",
+    "material": "Aluminum Alloy",
+    "color": "Copper"
+  },
+  "isAvailable": true,
+  "images": [],
+  "__v": 0,
+  "createdAt": {
+    "$date": "2026-04-12T07:14:19.988Z"
+  },
+  "updatedAt": {
+    "$date": "2026-04-12T07:14:19.988Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69db464bbcb3808e605888b8"
+  },
+  "name": "Orays 16 Inch Matte Black",
+  "brand": "Orays",
+  "size": "16\"",
+  "price": 26500,
+  "originalPrice": 44000,
+  "stock": 20,
+  "featured": false,
+  "ratings": 4.5,
+  "numReviews": 167,
+  "description": "Sleek matte black finish for aggressive look.",
+  "specifications": {
+    "finish": "Matte Black",
+    "material": "Aluminum Alloy",
+    "color": "Black"
+  },
+  "isAvailable": true,
+  "images": [],
+  "__v": 0,
+  "createdAt": {
+    "$date": "2026-04-12T07:14:19.988Z"
+  },
+  "updatedAt": {
+    "$date": "2026-04-12T07:14:19.988Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69db464bbcb3808e605888b9"
+  },
+  "name": "Orays 16 Inch Deep Silver",
+  "brand": "Orays",
+  "size": "16\"",
+  "price": 27500,
+  "originalPrice": 45000,
+  "stock": 18,
+  "featured": false,
+  "ratings": 4.4,
+  "numReviews": 134,
+  "description": "Classic deep silver finish for elegant appearance.",
+  "specifications": {
+    "finish": "Deep Silver",
+    "material": "Aluminum Alloy",
+    "color": "Silver"
+  },
+  "isAvailable": true,
+  "images": [],
+  "__v": 0,
+  "createdAt": {
+    "$date": "2026-04-12T07:14:19.988Z"
+  },
+  "updatedAt": {
+    "$date": "2026-04-12T07:14:19.988Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69db464bbcb3808e605888ba"
+  },
+  "name": "Orays 18 Inch Diamond Cut",
+  "brand": "Orays",
+  "size": "18\"",
+  "price": 35000,
+  "originalPrice": 55000,
+  "stock": 8,
+  "featured": true,
+  "ratings": 4.9,
+  "numReviews": 89,
+  "description": "Premium diamond cut finish for 18 inch wheels.",
+  "specifications": {
+    "finish": "Diamond Cut",
+    "material": "Aluminum Alloy",
+    "color": "Silver"
+  },
+  "isAvailable": true,
+  "images": [],
+  "__v": 0,
+  "createdAt": {
+    "$date": "2026-04-12T07:14:19.988Z"
+  },
+  "updatedAt": {
+    "$date": "2026-04-12T07:14:19.988Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69db464bbcb3808e605888bb"
+  },
+  "name": "Orays 18 Inch Sport Edition",
+  "brand": "Orays",
+  "size": "18\"",
+  "price": 38000,
+  "originalPrice": 58000,
+  "stock": 6,
+  "featured": true,
+  "ratings": 4.8,
+  "numReviews": 67,
+  "description": "Sport edition with racing design for performance cars.",
+  "specifications": {
+    "finish": "Sport",
+    "material": "Aluminum Alloy",
+    "color": "Gun Metal"
+  },
+  "isAvailable": true,
+  "images": [],
+  "__v": 0,
+  "createdAt": {
+    "$date": "2026-04-12T07:14:19.988Z"
+  },
+  "updatedAt": {
+    "$date": "2026-04-12T07:14:19.988Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69db464bbcb3808e605888bc"
+  },
+  "name": "Orays 20 Inch Premium Chrome",
+  "brand": "Orays",
+  "size": "20\"",
+  "price": 45000,
+  "originalPrice": 65000,
+  "stock": 5,
+  "featured": true,
+  "ratings": 5,
+  "numReviews": 45,
+  "description": "Premium chrome finish for luxury cars and SUVs.",
+  "specifications": {
+    "finish": "Chrome",
+    "material": "Aluminum Alloy",
+    "color": "Chrome"
+  },
+  "isAvailable": true,
+  "images": [],
+  "__v": 0,
+  "createdAt": {
+    "$date": "2026-04-12T07:14:19.988Z"
+  },
+  "updatedAt": {
+    "$date": "2026-04-12T07:14:19.988Z"
+  }
+}]
